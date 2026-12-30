@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>org.iosautosigner.helper.refresh-now</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOURNAME/code/iOSAutoSigner/bin/iOSAutoSigner.app/Contents/MacOS/ios-autosigner</string>
+    <string>refresh-now</string>
+  </array>
+  <!-- No StartInterval, RunAtLoad false: this job does nothing on its own.
+       It exists only to be kickstarted on demand (by the operator, from the VM):
+       launchctl kickstart gui/501/org.iosautosigner.helper.refresh-now
+       It runs the full pipeline immediately, ignoring the 5-day window. -->
+  <key>RunAtLoad</key>
+  <false/>
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>LowPriorityIO</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/YOURNAME/Library/Logs/ios-autosigner.launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOURNAME/Library/Logs/ios-autosigner.launchd.log</string>
+</dict>
+</plist>

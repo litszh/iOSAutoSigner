@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "id": "myapp",
+      "displayName": "MyApp",
+      "projectDir": "/Users/YOURNAME/code/MyApp",
+      "xcodeproj": "MyApp.xcodeproj",
+      "scheme": "MyApp",
+      "appBundleRel": ".derived-device/Build/Products/Release-iphoneos/MyApp.app",
+      "bundleId": "com.example.myapp",
+      "profileNames": ["XC com example myapp", "iOS Team Provisioning Profile: com.example.myapp"],
+      "destination": "generic/platform=iOS",
+      "deviceId": "YOUR-DEVICE-ID",
+      "deviceName": "My iPhone",
+      "extraBuildSettings": ["DEVELOPMENT_TEAM=YOURTEAMID"],
+      "windowDays": 5
+    }
+  ]
+}

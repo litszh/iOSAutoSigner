@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>org.iosautosigner.helper</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOURNAME/code/iOSAutoSigner/bin/iOSAutoSigner.app/Contents/MacOS/ios-autosigner</string>
+    <string>watch</string>
+  </array>
+  <!-- Wake every 30 min; the binary itself decides in <1s whether there is
+       anything to do (same window rule as the old refresh.sh), so idle cost
+       is effectively zero. Runs in Jun's GUI session (gui/501) so codesign
+       and Accessibility GUI automation work. -->
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>LowPriorityIO</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/YOURNAME/Library/Logs/ios-autosigner.launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOURNAME/Library/Logs/ios-autosigner.launchd.log</string>
+</dict>
+</plist>
