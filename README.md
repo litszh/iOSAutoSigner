@@ -29,10 +29,10 @@ last successful install is 5+ days old it:
 
 ## Setup
 
-1. Copy `apps.example.json` to `apps.json` and fill in your apps, device ID
-   (`xcrun devicectl list devices`), and team ID.
-2. Set your Apple ID in `Sources/iOSAutoSigner/main.swift` (`kAppleID`) —
-   or better, keep it out of git.
+1. Run scripts/install.sh; it creates apps.json under
+   ~/Library/Application Support/iOSAutoSigner/ from the example.
+   Fill in your apps, device ID (xcrun devicectl list devices), team ID.
+2. Export IOSAUTOSIGNER_APPLE_ID with your Apple ID.
 3. `scripts/setup.sh` stores the Apple ID password in a dedicated keychain
    item (never in a file).
 4. `make` builds and signs the helper with a stable identity so TCC and
